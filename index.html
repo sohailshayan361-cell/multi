@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Home</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        <h2>ShopEase</h2>
+    </div>
+
+    <nav>
+
+        <a href="index.html" class="active">Home</a>
+
+        <a href="products.html">Products</a>
+
+        <a href="cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Cart
+            <span id="cart-count">0</span>
+        </a>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Big Sale 50% OFF</h1>
+
+        <p>
+            Buy premium products at the best prices.
+            Fast delivery with secure payment.
+        </p>
+
+        <a href="products.html" class="btn">
+            Shop Now
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <h2>Categories</h2>
+
+    <div class="category-container">
+
+        <div class="category">
+            <i class="fa-solid fa-laptop"></i>
+            <h3>Laptops</h3>
+        </div>
+
+        <div class="category">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Mobiles</h3>
+        </div>
+
+        <div class="category">
+            <i class="fa-solid fa-headphones"></i>
+            <h3>Headphones</h3>
+        </div>
+
+        <div class="category">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Watches</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="featured">
+
+<h2>Featured Products</h2>
+
+<div class="products">
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?1">
+
+<h3>Gaming Laptop</h3>
+
+<p>$950</p>
+
+<button onclick="addToCart('Gaming Laptop',950)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?2">
+
+<h3>Smart Phone</h3>
+
+<p>$500</p>
+
+<button onclick="addToCart('Smart Phone',500)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?3">
+
+<h3>Wireless Headphones</h3>
+
+<p>$120</p>
+
+<button onclick="addToCart('Wireless Headphones',120)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?4">
+
+<h3>Smart Watch</h3>
+
+<p>$180</p>
+
+<button onclick="addToCart('Smart Watch',180)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+<h2>Subscribe</h2>
+
+<p>
+Get latest offers and discounts.
+</p>
+
+<input type="email"
+placeholder="Enter Email">
+
+<button>Subscribe</button>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 ShopEase
+
+</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-twitter"></i>
+
+<i class="fab fa-linkedin"></i>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

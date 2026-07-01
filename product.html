@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Products</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+
+<div class="logo">
+<h2>ShopEase</h2>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="products.html" class="active">Products</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+Cart
+
+<span id="cart-count">0</span>
+
+</a>
+
+</nav>
+
+</header>
+
+<!-- Search -->
+
+<section style="padding:40px 8%;">
+
+<h2 style="text-align:center;">Our Products</h2>
+
+<br>
+
+<input
+type="text"
+id="search"
+placeholder="Search Products..."
+style="width:100%;
+padding:15px;
+font-size:18px;
+border:1px solid #ccc;
+border-radius:8px;">
+
+</section>
+
+<!-- Products -->
+
+<section>
+
+<div class="products" id="product-list">
+
+<!-- Product 1 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?11">
+
+<h3>Gaming Laptop</h3>
+
+<p>$950</p>
+
+<button onclick="addToCart('Gaming Laptop',950)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 2 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?12">
+
+<h3>MacBook Pro</h3>
+
+<p>$1600</p>
+
+<button onclick="addToCart('MacBook Pro',1600)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 3 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?13">
+
+<h3>iPhone 16</h3>
+
+<p>$1200</p>
+
+<button onclick="addToCart('iPhone 16',1200)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 4 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?14">
+
+<h3>Samsung S25</h3>
+
+<p>$999</p>
+
+<button onclick="addToCart('Samsung S25',999)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 5 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?15">
+
+<h3>Smart Watch</h3>
+
+<p>$180</p>
+
+<button onclick="addToCart('Smart Watch',180)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 6 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?16">
+
+<h3>Wireless Headphones</h3>
+
+<p>$140</p>
+
+<button onclick="addToCart('Wireless Headphones',140)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 7 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?17">
+
+<h3>Bluetooth Speaker</h3>
+
+<p>$90</p>
+
+<button onclick="addToCart('Bluetooth Speaker',90)">
+Add to Cart
+</button>
+
+</div>
+
+<!-- Product 8 -->
+
+<div class="card">
+
+<img src="https://picsum.photos/300/250?18">
+
+<h3>Gaming Mouse</h3>
+
+<p>$60</p>
+
+<button onclick="addToCart('Gaming Mouse',60)">
+Add to Cart
+</button>
+
+</div>
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?19" alt="Keyboard">
+
+    <h3>Mechanical Keyboard</h3>
+
+    <p>$80</p>
+
+    <button onclick="addToCart('Mechanical Keyboard',80)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 10 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?20" alt="Monitor">
+
+    <h3>24 Inch Monitor</h3>
+
+    <p>$220</p>
+
+    <button onclick="addToCart('24 Inch Monitor',220)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 11 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?21" alt="Camera">
+
+    <h3>DSLR Camera</h3>
+
+    <p>$750</p>
+
+    <button onclick="addToCart('DSLR Camera',750)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 12 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?22" alt="Tablet">
+
+    <h3>Android Tablet</h3>
+
+    <p>$350</p>
+
+    <button onclick="addToCart('Android Tablet',350)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 13 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?23" alt="Printer">
+
+    <h3>Wireless Printer</h3>
+
+    <p>$260</p>
+
+    <button onclick="addToCart('Wireless Printer',260)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 14 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?24" alt="Power Bank">
+
+    <h3>Power Bank</h3>
+
+    <p>$45</p>
+
+    <button onclick="addToCart('Power Bank',45)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 15 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?25" alt="Gaming Chair">
+
+    <h3>Gaming Chair</h3>
+
+    <p>$300</p>
+
+    <button onclick="addToCart('Gaming Chair',300)">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Product 16 -->
+
+<div class="card">
+
+    <img src="https://picsum.photos/300/250?26" alt="USB Hub">
+
+    <h3>USB Hub</h3>
+
+    <p>$35</p>
+
+    <button onclick="addToCart('USB Hub',35)">
+        Add to Cart
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+    <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+
+    <div class="social">
+
+        <i class="fab fa-facebook"></i>
+
+        <i class="fab fa-instagram"></i>
+
+        <i class="fab fa-twitter"></i>
+
+        <i class="fab fa-linkedin"></i>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+const search = document.getElementById("search");
+
+search.addEventListener("keyup", function(){
+
+    let value = search.value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card){
+
+        let name = card.querySelector("h3").innerText.toLowerCase();
+
+        if(name.indexOf(value) > -1){
+
+            card.style.display = "block";
+
+        }else{
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+});
+</script>
+</body>
+</html>
